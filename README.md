@@ -38,6 +38,8 @@ The points `a`, `b`, and `c` must be in _counterclockwise_ order, or the sign of
 - Returns a _negative_ value if `d` lies _below_ the plane.
 - Returns _zero_ if the points are _coplanar_.
 
+The `y` axis still points down. For a triangle in the `z = 0` plane, `orient3d` has the same sign as `orient2d` on its `x, y` coordinates when `dz > 0`, and the opposite sign when `dz < 0`.
+
 The result is also an approximation of six times the signed volume of the tetrahedron defined by the four points.
 
 ### `insphere(ax,ay,az, bx,by,bz, cx,cy,cz, dx,dy,dz, ex,ey,ez)`
